@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Saranya Akka 💖</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #fff; }
+            to { text-shadow: 0 0 25px #ffdde1; }
+        }
+
+        .message {
+            font-size: 1.4em;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 12px 25px;
+            font-size: 1em;
+            background: white;
+            color: #ff4f81;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ff4f81;
+            color: white;
+        }
+
+        .hidden {
+            display: none;
+            margin-top: 25px;
+            font-size: 1.3em;
+            animation: fadeIn 2s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎂 Happy Birthday Saranya Akka 🎂</h1>
+
+    <p class="message">
+        Dear Saranya Akka 💕<br><br>
+        You may not be my sister by blood, but you are truly my sister by heart. ❤️<br>
+        You have always been there for me with love, care, and support.<br><br>
+        I’m so lucky to have you in my life. ✨<br>
+        May your days be filled with happiness, laughter, and success! 🌸
+    </p>
+
+    <button class="btn" onclick="showSurprise()">Click for a Special Message 🎁</button>
+
+    <p id="surprise" class="hidden">
+        💖 No matter what, you will always be my Akka 💖<br>
+        Thank you for everything you do!<br><br>
+        Love you forever, Saranya Akka 🫶✨
+    </p>
+</div>
+
+<script>
+    function showSurprise() {
+        document.getElementById("surprise").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
