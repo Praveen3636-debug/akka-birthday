@@ -60,6 +60,26 @@
             from { opacity: 0; }
             to { opacity: 1; }
         }
+
+        .tamil-kavithai {
+            font-size: 1.5em;
+            color: white;
+            margin-top: 30px;
+            font-family: 'Segoe UI';
+            line-height: 1.6;
+            min-height: 120px;
+        }
+
+        .images {
+            margin-top: 25px;
+        }
+
+        .images img {
+            width: 250px;
+            border-radius: 15px;
+            margin: 10px;
+        }
+
     </style>
 </head>
 <body>
@@ -75,6 +95,15 @@
         May your days be filled with happiness, laughter, and success! 🌸
     </p>
 
+    <!-- Akka-Thambi Images -->
+    <div class="images">
+        <img src="akka.jpg" alt="Akka">
+        <img src="thambi.jpg" alt="Thambi">
+    </div>
+
+    <!-- Tamil Kavithai Section -->
+    <div class="tamil-kavithai" id="kavithai"></div>
+
     <button class="btn" onclick="showSurprise()">Click for a Special Message 🎁</button>
 
     <p id="surprise" class="hidden">
@@ -85,9 +114,27 @@
 </div>
 
 <script>
+    // Surprise message
     function showSurprise() {
         document.getElementById("surprise").style.display = "block";
     }
+
+    // Non-blood Akka Tamil kavithai
+    const kavithais = [
+        "அக்கா, உன் அன்பு என் இதயத்தில் ஊற்றமாய் நிரம்புகிறது, உன்னோடு நான் பகிர்ந்த ஒவ்வொரு நிமிடமும் நினைவாகும். உன் உதவி, உன் கவனம், உன் பாசம் – எல்லாம் என் வாழ்வின் அருமை. உன் பிறந்த நாளில் என் மனமார்ந்த வாழ்த்துக்கள்!",
+        "நாம் ரத்தம் பந்தமாக இணைக்கப்படாமலே, உன் பாசம் என் இதயத்தை பிணைத்துள்ளது. நான் எப்போதும் உன் அக்காவாக இருக்கும், உன்னோடு கொண்டிருக்கும் உறவு வாழ்நாளும் உறுதி.",
+        "நான் எப்போது கவலைப்பட்டாலும், நீ என் அருகே இருப்பாய். உன் பாசம், கவனம், உன்னோடு இருந்த சந்தோஷங்கள் என்னுள் என்றும் ஒளி வீசும். இனிய பிறந்த நாள் வாழ்த்துகள், என் அன்பான அக்காவுக்கு!",
+        "நாம் ரத்தத்தில் இணைக்கப்படவில்லை என்றாலும், உன் அன்பும் உறவும் என் வாழ்வின் உயர்ந்த ரத்தமாக உள்ளது. நீ என் அக்கா, நான் உன் தம்பி; இந்த உறவு எப்போதும் நிலைத்திருக்கட்டும்.",
+        "நீ என் வாழ்வில் ஒரு நட்சத்திரம், உன் பாசம் என் இதயத்தில் ஒளிரும் ஒளி. இனிய பிறந்த நாள், அன்பான அக்கா! நம் அன்பு எப்போதும் புதுமையாகவே இருக்கும்."
+    ];
+
+    let i = 0;
+    function rotateKavithai() {
+        document.getElementById("kavithai").innerText = kavithais[i];
+        i = (i + 1) % kavithais.length;
+    }
+    setInterval(rotateKavithai, 7000); // change every 7 seconds
+    rotateKavithai();
 </script>
 
 </body>
